@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "release_date": "2023-10-15",
+  "download_url": "https://github.com/votrenom/tischool/releases/download/v1.0.1/TISchool_Installer.exe",
+  "release_notes": "Correction de bugs\nNouvelle fonctionnalité ajoutée",
+  "mandatory": false,
+  "changelog": [
+    "Correction des problèmes de connexion",
+    "Amélioration de l'interface utilisateur",
+    "Nouveau système de sauvegarde",
+    "Mise à jour du système de sécurité"
+  ]
+}
